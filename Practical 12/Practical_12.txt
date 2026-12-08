@@ -1,0 +1,24 @@
+Experiment No. 12 
+ 
+Aim:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Objective:
+Build a styled HTML5 student profile webpage that showcases basic CSS selectors (element, class, ID, attribute), combinators (descendant, child, adjacent sibling), the CSS specificity hierarchy, and property inheritance in action.
+
+Key CSS Concepts Demonstrated:
+1. Basic Selectors:
+   - Element Selector (body, p, h2): Targets all elements of that HTML tag.
+   - Class Selector (.profile-card, .skill-tag): Reusable styles applied to multiple elements.
+   - ID Selector (#student-header): Unique style applied to one specific element.
+   - Attribute Selector (a[target="_blank"], input[type="email"]): Targets elements based on the presence or value of an HTML attribute.
+2. Combined Selectors (Combinators):
+   - Descendant Selector (.education-list li): Targets all <li> elements nested anywhere inside .education-list.
+   - Child Selector (.contact-box > p): Targets only direct <p> children of .contact-box.
+   - Adjacent Sibling Selector (h2 + p): Targets the first <p> immediately following an <h2>.
+3. CSS Specificity Hierarchy:
+   - Demonstrates how more specific selectors override less specific ones on the same element:
+     Element (0,0,1) < Class / Attribute (0,1,0) < ID (1,0,0) < Inline Style (1,0,0,0).
+
+Conclusion- 
+Through this practical, I learned how to create a student profile webpage using HTML and CSS. I understood the use of different CSS selectors, including element, class, ID, attribute, and combined selectors, to apply styling to different webpage elements. I also learned how CSS specificity determines the priority of styling rules when multiple selectors are applied to the same element. Additionally, I understood the concept of inheritance, where certain CSS properties are passed from parent elements to their child elements. This practical helped me improve my understanding of CSS and how it can be used to design and organize a webpage effectively
