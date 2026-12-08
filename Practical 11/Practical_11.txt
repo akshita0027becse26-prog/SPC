@@ -1,22 +1,35 @@
 Experiment No. 11
  
-Aim:
-Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+Aim : 
+Create a program using while loop to print the sum of first n natural numbers. 
+ 
+Concept Used :  
+While Loop in C 
+ 
+A while loop is an entry-controlled loop that repeatedly executes a block of statements as long as the given condition is true. 
+ 
+In this program, a while loop is used to calculate the sum of the first n natural numbers. 
+2. Logic / Working 
+-Take the value of n from the user. 
+-Initialize sum = 0 and i = 1. 
+-Use a while loop to add numbers from 1 to n. 
+-Increment i after every iteration. 
+-Display the final sum. 
 
-Objective:
-Build a styled HTML5 webpage that applies all three CSS implementation methods (inline, internal, and external) while demonstrating CSS selectors, color formats, measurement units, typography properties, and text formatting rules.
+4 Stages of C Compilation Flow
 
-Key CSS Concepts Demonstrated:
-1. Three Ways to Apply CSS:
-   - External CSS (<link rel="stylesheet" href="style.css">): Stores global styles in a separate .css file for reusability across pages.
-   - Internal CSS (<style> inside <head>): Defines page-specific styles within the HTML document.
-   - Inline CSS (style="..." attribute): Applies quick, single-element overrides directly on an HTML tag (highest specificity).
-2. CSS Selectors:
-   - Universal Selector (*): Resets default browser margins/padding.
-   - Element / Tag Selector (body, h1, p): Styles all instances of a specific tag.
-   - Class Selector (.card, .highlight): Targets multiple elements sharing a class attribute.
-   - ID Selector (#main-banner): Targets a single unique element on the page.
-   - Group & Descendant Selectors (h2, h3 and nav a): Styles multiple elements together or elements nested inside a parent.
+1. Preprocessing (sum_natural_while.c -> sum_natural_while.i)
+   Command: gcc -E sum_natural_while.c -o sum_natural_while.i
+   Action: Strips comments and inserts <stdio.h> header declarations (printf, scanf) into the source file.
 
-Conclusion- 
-Through this practical, I learned how to create and style an informative college webpage using HTML and CSS. I understood how to use inline, internal, and external CSS to apply different styles to webpage elements. I also learned about different CSS selectors, such as element, class, and ID selectors, to style specific parts of a webpage. Additionally, I understood how to use different colours, units, typography, and text styling properties like font-family, font-size, text-align, and text-decoration. This practical helped me understand how CSS can improve the appearance, layout, spacing, and readability of a webpage and make it more attractive and user-friendly. 
+2. Compilation (sum_natural_while.i -> sum_natural_while.s)
+   Command: gcc -S sum_natural_while.i -o sum_natural_while.s
+   Action: Checks syntax, validates loop condition (i <= n) and accumulator logic (sum += i; i++), and generates Assembly loop labels and conditional jump instructions.
+
+3. Assembly (sum_natural_while.s -> sum_natural_while.o)
+   Command: gcc -c sum_natural_while.s -o sum_natural_while.o
+   Action: Converts Assembly comparison, addition, increment, and backward-branch instructions into machine-level binary object code.
+
+4. Linking (sum_natural_while.o -> sum_natural_while / sum_natural_while.exe)
+   Command: gcc sum_natural_while.o -o sum_natural_while
+   Action: Links object code with the C Standard Library (printf, scanf) to produce the final executable.
